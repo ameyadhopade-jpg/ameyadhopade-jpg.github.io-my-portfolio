@@ -1,0 +1,17 @@
+{
+  "name": "Daily Science Discovery",
+  "short_name": "DailyScience",
+  "description": "Explore a new scientific concept or cosmic image every day.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#58a6ff",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1083/1083461.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

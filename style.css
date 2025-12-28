@@ -1,0 +1,63 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    background: #161b22;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #30363d;
+}
+
+h1, h3 { color: #58a6ff; text-align: center; }
+
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 10px 18px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+    border: 1px solid #30363d;
+}
+
+#random-btn { background: #238636; color: white; border: none; }
+#share-btn { background: #21262d; color: #58a6ff; }
+#fav-btn { background: #21262d; color: #f85149; }
+
+button:hover { opacity: 0.8; }
+
+#media-container img, #media-container iframe {
+    width: 100%;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.hidden { display: none; }
+
+.fav-item {
+    background: #0d1117;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.fav-item a { color: #58a6ff; text-decoration: none; }
+
+hr { border: 0; border-top: 1px solid #30363d; margin: 30px 0; }

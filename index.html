@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Science Discovery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>NASA's fun fact of the Day</h1>
+        
+        <div class="controls">
+            <button id="random-btn">New Discovery</button>
+            <button id="share-btn">Share</button>
+            <button id="fav-btn">❤️ Favorite</button>
+        </div>
+
+        <div id="content-loader" class="loader">Exploring the cosmos...</div>
+        
+        <div id="fact-card" class="hidden">
+            <h2 id="title"></h2>
+            <div id="media-container"></div>
+            <p id="explanation"></p>
+            <p class="date">Source: NASA APOD | <span id="date-text"></span></p>
+        </div>
+
+        <hr>
+        <h3>Your Saved Favorites</h3>
+        <div id="favorites-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
